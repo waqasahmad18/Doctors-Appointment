@@ -5,6 +5,7 @@ import { useAuth } from "../../../context/AuthContext";
 const NavMenu = () => {
   const { user } = useAuth();
   const navigate = useNavigate();
+  const portalPath = "/admin/login";
 
   return (
     <div className="collapse navbar-collapse navbar-menu-collapse" id="mainNavbar">
@@ -32,6 +33,16 @@ const NavMenu = () => {
         <li className="nav-item">
           <NavLink to="/contact" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
             Contact
+          </NavLink>
+        </li>
+        <li className="nav-item">
+          <NavLink
+            to={portalPath}
+            className={({ isActive }) =>
+              isActive ? "nav-link nav-portal-link active" : "nav-link nav-portal-link"
+            }
+          >
+            Portal
           </NavLink>
         </li>
       </ul>

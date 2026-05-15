@@ -25,7 +25,6 @@ import AdminDashboard from "./admin/AdminDashboard";
 import AdminUsers from "./admin/AdminUsers";
 import AdminDoctors from "./admin/AdminDoctors";
 import AdminAppointments from "./admin/AdminAppointments";
-import AdminMessages from "./admin/AdminMessages";
 import AdminProtectedRoute from "./components/Admin/AdminProtectedRoute";
 
 const App = () => {
@@ -68,7 +67,6 @@ const App = () => {
               <Route path="/admin/users" element={<AdminUsers />} />
               <Route path="/admin/doctors" element={<AdminDoctors />} />
               <Route path="/admin/appointments" element={<AdminAppointments />} />
-              <Route path="/admin/messages" element={<AdminMessages />} />
             </Route>
           </Route>
 

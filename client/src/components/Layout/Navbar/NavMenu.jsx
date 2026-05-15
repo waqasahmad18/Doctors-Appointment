@@ -1,9 +1,11 @@
 import React from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import { useAuth } from "../../../context/AuthContext";
+import { useAdminAuth } from "../../../context/AdminAuthContext";
 
 const NavMenu = () => {
   const { user } = useAuth();
+  const { admin } = useAdminAuth();
   const navigate = useNavigate();
 
   return (
@@ -32,6 +34,16 @@ const NavMenu = () => {
         <li className="nav-item">
           <NavLink to="/contact" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
             Contact
+          </NavLink>
+        </li>
+        <li className="nav-item">
+          <NavLink
+            to={admin ? "/home" : "/admin/login"}
+            className={({ isActive }) =>
+              isActive ? "nav-link nav-portal-link active" : "nav-link nav-portal-link"
+            }
+          >
+            Portal
           </NavLink>
         </li>
       </ul>

@@ -43,7 +43,7 @@ const AdminLogin = () => {
         <div className="admin-login-brand-inner">
           <img src="/logo.svg" alt="MediCare Plus" className="admin-login-logo" />
           <h1>Doctor Appointment</h1>
-          <p>Admin control panel — manage users, doctors, appointments &amp; messages.</p>
+          <p>Admin control panel — manage users, doctors and appointments.</p>
           <ul className="admin-login-features">
             <li>
               <i className="fa-solid fa-chart-line" aria-hidden="true" />
@@ -74,14 +74,15 @@ const AdminLogin = () => {
           </div>
 
           <div className="admin-login-field">
-            <label htmlFor="admin-email">Email / Username</label>
+            <label htmlFor="admin-username">Username</label>
             <input
-              id="admin-email"
+              id="admin-username"
               type="text"
+              className="admin-login-input"
               placeholder="admin@123"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              autoComplete="email"
+              autoComplete="username"
               required
             />
           </div>

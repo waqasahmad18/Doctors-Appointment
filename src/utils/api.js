@@ -22,7 +22,7 @@ export const apiRequest = async (endpoint, options = {}) => {
     });
   } catch {
     throw new Error(
-      "Backend server is not running. Open a terminal and run: npm run server"
+      "Backend is not running. Open a terminal and run: npm run amjad"
     );
   }
 

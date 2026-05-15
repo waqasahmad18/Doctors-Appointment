@@ -49,14 +49,6 @@ const AdminLayout = () => {
           >
             APPOINTEMNTS
           </NavLink>
-          <NavLink
-            to="/admin/messages"
-            className={({ isActive }) =>
-              isActive ? "admin-nav-link active" : "admin-nav-link"
-            }
-          >
-            MESSAGES
-          </NavLink>
           <button type="button" className="admin-logout-btn" onClick={handleLogout}>
             LOGOUT
           </button>

@@ -7,10 +7,12 @@
     "build": "npm run build --prefix client",
     "preview": "npm run preview --prefix client",
     "lint": "npm run lint --prefix client",
-    "server": "node server/index.js",
-    "dev:server": "node --watch server/index.js",
+    "server": "node Amjad/index.js",
+    "dev:server": "node --watch Amjad/index.js",
+    "amjad": "node Amjad/index.js",
+    "dev:amjad": "node --watch Amjad/index.js",
     "install:client": "npm install --prefix client",
-    "install:server": "npm install --prefix server",
-    "install:all": "npm install --prefix client && npm install --prefix server"
+    "install:amjad": "npm install --prefix Amjad",
+    "install:all": "npm install --prefix client && npm install --prefix Amjad"
   }
 }

@@ -173,42 +173,46 @@
   margin-bottom: 8px;
 }
 
-.admin-login-field input[type="email"] {
+.admin-login-field .admin-login-input,
+.admin-login-password-wrap .auth-password-field input {
+  display: block;
   width: 100%;
   padding: 13px 16px;
   border: 1px solid #d5dddd;
   border-radius: 8px;
   font-size: 1rem;
+  line-height: 1.4;
   box-sizing: border-box;
   background: #fff;
+  color: #222;
   transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-.admin-login-field input[type="email"]:focus {
+.admin-login-password-wrap .auth-password-field input {
+  padding-right: 2.75rem;
+  border-bottom: 1px solid #d5dddd;
+}
+
+.admin-login-field .admin-login-input:focus,
+.admin-login-password-wrap .auth-password-field input:focus {
   outline: none;
   border-color: #008080;
   box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.15);
+}
+
+.admin-login-field .admin-login-input:-webkit-autofill,
+.admin-login-password-wrap .auth-password-field input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #fff inset;
+  -webkit-text-fill-color: #222;
+  box-shadow: 0 0 0 1000px #fff inset;
 }
 
 .admin-login-password-wrap .auth-field {
   margin-bottom: 0;
 }
 
-.admin-login-password-wrap .auth-password-field input {
-  width: 100%;
-  padding: 13px 16px;
-  padding-right: 2.5rem;
-  border: 1px solid #d5dddd;
-  border-radius: 8px;
-  font-size: 1rem;
-  box-sizing: border-box;
-  background: #fff;
-}
-
-.admin-login-password-wrap .auth-password-field input:focus {
-  outline: none;
-  border-color: #008080;
-  box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.15);
+.admin-login-password-wrap .auth-password-field {
+  position: relative;
 }
 
 .admin-login-password-wrap .auth-password-toggle {

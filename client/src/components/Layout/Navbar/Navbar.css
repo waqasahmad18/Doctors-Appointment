@@ -144,6 +144,15 @@
   color: var(--teal) !important;
 }
 
+.navbar-menu-collapse .nav-portal-link {
+  color: var(--teal) !important;
+  font-weight: 700;
+}
+
+.navbar-menu-collapse .nav-portal-link:hover {
+  color: #006666 !important;
+}
+
 .navbar-actions {
   display: flex;
   align-items: center;
