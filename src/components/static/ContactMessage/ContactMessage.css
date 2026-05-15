@@ -1,0 +1,61 @@
+.message-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 50px 0px;
+}
+
+.location-map {
+  box-shadow: 5px 5px rgb(207, 207, 207);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.mform {
+  display: flex;
+  flex-direction: column;
+}
+
+.mform h1,
+.mform h2 {
+  color: teal;
+}
+
+.mform input,
+.mform textarea {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid lightgrey;
+}
+
+.mform button,
+.mform .mform-submit {
+  background-color: black;
+  color: white;
+}
+
+.mform button:hover,
+.mform .mform-submit:hover {
+  background-color: teal;
+  color: white;
+}
+
+@media (max-width: 991px) {
+  .message-container {
+    flex-direction: column;
+    margin: 30px 1rem;
+    padding: 0;
+    gap: 1.5rem;
+  }
+
+  .message-container > * {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .location-map iframe {
+    width: 100% !important;
+    height: 280px !important;
+  }
+}

@@ -1,0 +1,18 @@
+.review-container {
+  background-color: aliceblue;
+  padding: 40px 0;
+}
+
+.review-container .heading-container {
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.review-container .heading-container p {
+  color: var(--teal);
+  font-weight: 600;
+}
+
+.review-container .icon {
+  color: rgba(231, 182, 4, 0.9);
+}

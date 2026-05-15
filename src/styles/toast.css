@@ -1,0 +1,37 @@
+/* Toasts: top-center, aligned with login/register form area (below navbar) */
+
+.app-toaster {
+  top: clamp(155px, 26vh, 280px) !important;
+  z-index: 9999 !important;
+}
+
+.app-toaster > div {
+  justify-content: center;
+}
+
+.app-toaster [role="status"] {
+  max-width: min(420px, calc(100vw - 2rem));
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Contact message custom toast — same vertical position */
+.app-toaster-message {
+  top: clamp(155px, 26vh, 280px) !important;
+  z-index: 9999 !important;
+  pointer-events: none;
+}
+
+@media (max-width: 991px) {
+  .app-toaster,
+  .app-toaster-message {
+    top: clamp(145px, 24vh, 240px) !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .app-toaster,
+  .app-toaster-message {
+    top: clamp(135px, 22vh, 210px) !important;
+  }
+}

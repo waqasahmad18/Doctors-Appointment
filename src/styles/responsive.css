@@ -1,0 +1,186 @@
+/* Site-wide mobile responsiveness */
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+.app {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* —— Short intro —— */
+@media (max-width: 991px) {
+  .intro-container .row {
+    flex-direction: column;
+  }
+
+  .intro-container .col-md-6 {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .health-image {
+    width: 100%;
+    max-width: 480px;
+    margin-bottom: 1.5rem;
+  }
+
+  .intro-container h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/* —— Why choose —— */
+@media (max-width: 991px) {
+  .why-container {
+    flex-direction: column;
+    padding: 0 1rem;
+  }
+
+  .why-container > div {
+    width: 100%;
+    max-width: 400px;
+    margin: 8px auto;
+  }
+}
+
+/* —— Patient reviews —— */
+@media (max-width: 768px) {
+  .review-container .swiper-slide {
+    padding: 0 0.5rem;
+  }
+
+  .review-container img {
+    width: 80px !important;
+    height: auto;
+  }
+}
+
+/* —— Contact / message —— */
+@media (max-width: 991px) {
+  .message-container {
+    flex-direction: column;
+    margin: 30px 1rem;
+    padding: 0 0.5rem;
+  }
+
+  .message-container > div {
+    width: 100% !important;
+    max-width: 100%;
+    margin-bottom: 1.5rem;
+  }
+
+  .location-map iframe {
+    width: 100% !important;
+    min-height: 260px;
+  }
+
+  .mform {
+    width: 100%;
+  }
+}
+
+/* —— Doctors grid —— */
+@media (max-width: 576px) {
+  .doc-container .col-md-3,
+  .doc-container .col-sm-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .doctor-card-img {
+    height: 200px;
+  }
+}
+
+/* —— User profile dashboard —— */
+@media (max-width: 767px) {
+  .user-profile-page .row {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .user-profile-page .col-md-3,
+  .user-profile-page .col-md-8 {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .user-profile-page .button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: stretch;
+  }
+
+  .user-profile-page .button-container .btn {
+    margin: 0 !important;
+    width: 100%;
+  }
+
+  .user-avatar-lg {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto;
+  }
+}
+
+/* —— Appointment page —— */
+@media (max-width: 767px) {
+  .calender {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .docinfo-container .row {
+    flex-direction: column;
+  }
+}
+
+/* —— Footer —— */
+@media (max-width: 576px) {
+  .mt-5.text-center.bg-dark {
+    padding: 2rem 1rem !important;
+  }
+
+  .mt-5.text-center.bg-dark h4 {
+    font-size: 1rem;
+  }
+
+  .mt-5.text-center.bg-dark h5 {
+    font-size: 0.9rem;
+  }
+}
+
+/* —— Auth —— */
+@media (max-width: 576px) {
+  .auth-container .auth-card {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .auth-container h2 {
+    font-size: 1.75rem;
+  }
+}
+
+/* —— Gallery —— */
+@media (max-width: 576px) {
+  .gallery-page,
+  [class*="gallery"] {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Ahmed Khan",
+    "speciality": "General Physician",
+    "pic": "/images/doctors/ahmed.jpg",
+    "degree": "MBBS, FCPS",
+    "about": "Experienced general physician with 8+ years in primary care and preventive medicine.",
+    "experience": 8,
+    "available": true,
+    "fee": 1500,
+    "icon": "fa-solid fa-user-doctor"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Sara Malik",
+    "speciality": "Dentist",
+    "pic": "/images/doctors/sara.jpg",
+    "degree": "BDS, MDS",
+    "about": "Specialist in dental care, root canal, and cosmetic dentistry for all ages.",
+    "experience": 5,
+    "available": true,
+    "fee": 2000,
+    "icon": "fa-solid fa-tooth"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Hassan Raza",
+    "speciality": "Cardiologist",
+    "pic": "/images/doctors/hassan.jpg",
+    "degree": "MBBS, MD Cardiology",
+    "about": "Heart specialist focused on diagnosis, ECG, and long-term cardiac treatment plans.",
+    "experience": 12,
+    "available": false,
+    "fee": 3500,
+    "icon": "fa-solid fa-heart-pulse"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Fatima Noor",
+    "speciality": "Gynecologist",
+    "pic": "/images/doctors/fatima.jpg",
+    "degree": "MBBS, FCPS Gynae",
+    "about": "Compassionate women's health care, pregnancy follow-ups, and routine checkups.",
+    "experience": 9,
+    "available": true,
+    "fee": 2500,
+    "icon": "fa-solid fa-person-pregnant"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Usman Ali",
+    "speciality": "Neurologist",
+    "pic": "/images/doctors/usman.jpg",
+    "degree": "MBBS, DM Neurology",
+    "about": "Expert in headaches, epilepsy, stroke recovery, and nervous system disorders.",
+    "experience": 10,
+    "available": true,
+    "fee": 4000,
+    "icon": "fa-solid fa-brain"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Ayesha Siddiqui",
+    "speciality": "Pediatrician",
+    "pic": "/images/doctors/ayesha.jpg",
+    "degree": "MBBS, DCH",
+    "about": "Dedicated child health specialist — vaccinations, growth, and common childhood illnesses.",
+    "experience": 6,
+    "available": true,
+    "fee": 1800,
+    "icon": "fa-solid fa-baby"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Bilal Shah",
+    "speciality": "Orthopedic",
+    "pic": "/images/doctors/bilal.jpg",
+    "degree": "MBBS, MS Ortho",
+    "about": "Bone, joint, and sports injury specialist with modern rehabilitation guidance.",
+    "experience": 11,
+    "available": false,
+    "fee": 3000,
+    "icon": "fa-solid fa-bone"
+  },
+  {
+    "id": 8,
+    "name": "Dr. Zainab Qureshi",
+    "speciality": "Eye Specialist",
+    "pic": "/images/doctors/zainab.jpg",
+    "degree": "MBBS, FCPS Ophthalmology",
+    "about": "Complete eye care — vision tests, cataract consultation, and lens prescriptions.",
+    "experience": 7,
+    "available": true,
+    "fee": 2200,
+    "icon": "fa-solid fa-eye"
+  }
+]

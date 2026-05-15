@@ -1,0 +1,248 @@
+.navbar-container {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.17);
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* —— Topbar —— */
+.topbar-desktop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  padding: 0.45rem 1rem;
+  background-color: var(--teal);
+  color: #fff;
+  font-family: var(--font-main);
+  font-size: 0.8rem;
+}
+
+.topbar-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+
+.topbar-item i {
+  flex-shrink: 0;
+}
+
+.topbar-mobile {
+  display: none;
+  background-color: var(--teal);
+  padding: 0.4rem 1rem;
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.topbar-mobile-link {
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.topbar-mobile-link:hover {
+  color: #e0ffff;
+}
+
+/* —— Main bar —— */
+.navbar-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 0.4rem 1rem;
+  gap: 0.5rem;
+  min-height: 70px;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.brand-logo {
+  height: 60px;
+  width: auto;
+  max-width: 130px;
+  object-fit: contain;
+}
+
+.navbar-main .navbar-toggler-custom {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 2px solid var(--teal, #008080);
+  border-radius: 8px;
+  background-color: #fff;
+  color: var(--teal, #008080);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar-toggler-bars {
+  font-size: 1.35rem;
+  line-height: 1;
+  color: inherit;
+}
+
+.navbar-main .navbar-toggler-custom:hover {
+  background-color: var(--teal, #008080);
+  color: #fff;
+  border-color: var(--teal, #008080);
+}
+
+.navbar-main .navbar-toggler-custom:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.2rem rgba(0, 128, 128, 0.35);
+}
+
+.navbar-main .navbar-toggler-custom[aria-expanded="true"] {
+  background-color: var(--teal, #008080);
+  color: #fff;
+  border-color: var(--teal, #008080);
+}
+
+/* —— Menu collapse —— */
+.navbar-menu-collapse {
+  flex-basis: 100%;
+  flex-grow: 1;
+  align-items: center;
+}
+
+.navbar-links {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navbar-menu-collapse .nav-link {
+  font-weight: 600;
+  color: #000 !important;
+  padding: 0.5rem 0.85rem !important;
+  white-space: nowrap;
+}
+
+.navbar-menu-collapse .nav-link.active {
+  color: var(--teal) !important;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+.btn-book-nav {
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+
+/* —— Desktop —— */
+@media (min-width: 992px) {
+  .navbar-main .navbar-toggler {
+    display: none;
+  }
+
+  .navbar-menu-collapse {
+    display: flex !important;
+    flex-basis: auto;
+    flex-grow: 1;
+    justify-content: flex-end;
+    border: none;
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  .navbar-links {
+    margin-right: 0.5rem;
+  }
+}
+
+@media (max-width: 1199px) {
+  .topbar-hide-md {
+    display: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .topbar-desktop {
+    display: none;
+  }
+
+  .topbar-mobile {
+    display: block;
+  }
+
+  .topbar-hide-sm {
+    display: none;
+  }
+
+  .navbar-main {
+    min-height: auto;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .brand-logo {
+    height: 50px;
+    max-width: 100px;
+  }
+
+  .navbar-menu-collapse {
+    margin-top: 0.25rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(128, 128, 128, 0.2);
+  }
+
+  .navbar-menu-collapse:not(.show) {
+    display: none;
+  }
+
+  .navbar-links {
+    flex-direction: column !important;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .navbar-menu-collapse .nav-link {
+    padding: 0.55rem 0.25rem !important;
+  }
+
+  .navbar-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    margin-left: 0;
+    gap: 0.5rem;
+  }
+
+  .btn-book-nav {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .brand-logo {
+    height: 44px;
+    max-width: 88px;
+  }
+}

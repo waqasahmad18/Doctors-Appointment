@@ -1,0 +1,14 @@
+/* Techinfo YT Doctor Appointment — exact video color palette */
+:root {
+  --teal: #008080;
+  --teal-dark: rgb(6, 77, 77);
+  --teal-hover: rgb(7, 158, 158);
+  --teal-btn: rgb(3, 171, 171);
+  --facility-bg: #9db4c0;
+  --card-hover: rgb(216, 255, 255);
+  --calendar-bg: rgb(249, 250, 172);
+  --review-bg: aliceblue;
+  --text-body: rgba(0, 0, 0, 0.836);
+  --text-muted: rgba(63, 61, 61);
+  --font-main: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}

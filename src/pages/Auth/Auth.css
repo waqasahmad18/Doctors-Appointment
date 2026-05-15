@@ -1,0 +1,157 @@
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  margin: 30px 0;
+  padding: 20px 15px;
+  background: #f5f5f5;
+}
+
+.auth-container .auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 2.5rem 2.75rem;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.auth-container .auth-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-container h2 {
+  color: teal;
+  text-align: center;
+  font-family: cursive, "Segoe Script", "Brush Script MT", serif;
+  font-size: 2.25rem;
+  font-weight: normal;
+  margin: 0 0 0.35rem;
+  line-height: 1.2;
+}
+
+.auth-container .auth-subtitle {
+  color: #9a9a9a;
+  text-align: center;
+  font-size: 0.95rem;
+  margin: 0 0 2rem;
+  text-transform: lowercase;
+}
+
+.auth-container .auth-field {
+  margin-bottom: 1.75rem;
+}
+
+.auth-password-field {
+  position: relative;
+}
+
+.auth-password-field input {
+  padding-right: 2.25rem;
+}
+
+.auth-password-toggle {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+  border: none;
+  background: transparent;
+  color: #008080;
+  cursor: pointer;
+  padding: 4px 6px;
+  line-height: 1;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-password-toggle:hover {
+  color: #006666;
+}
+
+.auth-password-toggle:focus {
+  outline: none;
+}
+
+.auth-container input {
+  display: block;
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid teal;
+  border-radius: 0;
+  padding: 8px 2px;
+  font-size: 0.95rem;
+  color: #333;
+  background: transparent;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.auth-container input::placeholder {
+  color: #b5b5b5;
+  text-transform: lowercase;
+}
+
+.auth-container input:focus {
+  border-bottom-color: #006666;
+}
+
+.auth-btn {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #5aaeff;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.auth-btn:hover:not(:disabled) {
+  background-color: #4498eb;
+  color: #fff;
+}
+
+.auth-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.auth-register-hint {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+.auth-register-hint a {
+  color: #008080;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.auth-footer {
+  margin-top: 0.75rem;
+  text-align: center;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.auth-footer a {
+  color: #2563eb;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.auth-footer a:hover {
+  color: #1d4ed8;
+}
